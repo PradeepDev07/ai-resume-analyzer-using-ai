@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+npm-debug.log*
+pnpm-lock.yaml
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.DS_Store
+frontend/.git_backup/
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Coverage
+coverage/
